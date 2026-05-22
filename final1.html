@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Final Task in JavaScript</title>
+    <link rel="stylesheet" href="./final2.css">
+</head>
+<body>
+    <h1>Real time API Project</h1>
+    <p> Cart : <span id ="cartitems">0</span> items in the cart |  Total:  $<span id ="carttotal">0</span> |    
+
+     <Span><input type="text" id="searchbox" placeholder="Search the product here"></Span></p>
+    <div class="filters">
+    <button onclick="filterCategory('electronics')">Electronics</button>
+    <button onclick="filterCategory('jewelery')">Jewelery</button>
+    <button onclick="filterCategory('men\'s clothing')">Men's Clothing</button>
+    <button onclick="filterCategory('women\'s clothing')">Women's Clothing</button>
+    <button onclick="filterCategory('all')">All</button>
+  </div>
+    <div id="products"></div>
+    <script src="./final3.js"></script>
+    
+</body>
+</html>
